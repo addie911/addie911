@@ -1,6 +1,6 @@
 # Hi, I'm Aditya Devgan 👋
 
-**B.Tech Computer Science and Engineering student** at **K.R. Mangalam University**, Gurugram · Batch **2026–2029** · Section C.
+**Bachelor of Computer Applications (BCA) student** at **K.R. Mangalam University**, Gurugram · Batch **2026–2029** · Section C.
 
 I am building strong foundations in Python, Linux and Git, and I enjoy turning everyday problems into small, well-documented tools. This semester I completed the CSE103 lab sequence: Linux command-line work, Bash automation, Git/GitHub collaboration, REST API interaction and a deployed developer portfolio.
 
